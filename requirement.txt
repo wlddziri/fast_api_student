@@ -1,2 +1,2 @@
-fastApi
+fastapi
 uvicorn
